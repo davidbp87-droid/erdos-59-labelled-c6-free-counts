@@ -34,3 +34,11 @@ submission located. OEIS searches by description and by terms
 e.g. A077838/A228626, which do not match) located no sequence for
 labelled C6-free graphs; absence of a located source is not a
 priority claim, and small labelled counts may well be known.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission og1w6e: VERIFIED)
+
+The reviewer's independent count agrees on all eight terms. The
+reviewer suggests that extending the count to n = 9 or 10 up to
+isomorphism (with automorphism weights) would be a reasonable OEIS
+submission; no such extension or OEIS submission is claimed here.
+Still finite/partial, no prize.
